@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="icon" type="image/png" href="ATMAZE_favicon.png" />
+  <title>Terms of Use - TalkTogether</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet" />
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      line-height: 1.7;
+      color: var(--bs-body-color);
+      background-color: var(--bs-body-bg);
+      padding-bottom: 3rem;
+    }
+    .container { max-width: 800px; }
+    h1, h2 { font-weight: 600; }
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 2rem;
+    }
+    .logo {
+      width: 100%;
+      max-width: 150px;
+      height: auto;
+    }
+    .switchers { display: flex; gap: 0.75rem; }
+    .switch-btn {
+      min-width: 120px;
+      height: 38px;
+      padding: 0 1rem;
+      font-size: 0.9rem;
+      white-space: nowrap;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+    }
+    a { color: var(--bs-primary); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .switchers .btn-outline-secondary {
+      border-color: #0d6efd !important;
+      color: #0d6efd !important;
+    }
+    .switchers .btn-outline-secondary:hover {
+      text-decoration: none !important;
+      background-color: #0d6efd !important;
+      color: #fff !important;
+    }
+  </style>
+</head>
+<body>
+  <div class="container py-5">
+    <div class="top-bar">
+      <img src="atmaze_logo_privacy_policy_page.png" alt="App logo" class="logo" />
+      <div class="switchers">
+        <a href="terms_of_use.html" class="btn btn-outline-secondary switch-btn">PL</a>
+        <button class="btn btn-outline-secondary switch-btn" id="themeToggle">🌙 Dark</button>
+      </div>
+    </div>
+
+    <h1 class="mb-4 text-center">Terms of Use - TalkTogether</h1>
+    <p><strong>Last updated: 24.02.2026</strong></p>
+
+    <h2 class="mt-4">1. General Provisions</h2>
+    <p>These Terms define the rules for using the TalkTogether mobile application ("App"), provided by ATMAZE ("Provider"). By using the App, you agree to these Terms.</p>
+
+    <h2 class="mt-4">2. Service Description</h2>
+    <p>TalkTogether is a free entertainment app with conversation prompts and game categories.</p>
+
+    <h2 class="mt-4">3. Rules of Use</h2>
+    <p>The user agrees to:</p>
+    <ul>
+      <li>use the App lawfully and respectfully,</li>
+      <li>not use the App in ways that violate rights of third parties,</li>
+      <li>not use the App for abusive, harmful, or aggressive behavior.</li>
+    </ul>
+
+    <h2 class="mt-4">4. Age and Content Notice</h2>
+    <p>The App is not intended for users under 13 years of age.</p>
+    <p>Some question categories may include relationship, party, or more mature topics. Users are responsible for selecting content appropriate for their age and context.</p>
+
+    <h2 class="mt-4">5. Privacy</h2>
+    <p>Rules for personal data processing are described in the Privacy Policy.</p>
+
+    <h2 class="mt-4">6. Intellectual Property</h2>
+    <p>All rights to the App, its name, visual assets, and content belong to ATMAZE unless stated otherwise.</p>
+
+    <h2 class="mt-4">7. Disclaimer of Warranties</h2>
+    <p>The App is provided "as is", without guarantees of uninterrupted or error-free operation.</p>
+    <p>To the maximum extent permitted by law, ATMAZE is not liable for indirect, incidental, or consequential damages related to using the App.</p>
+
+    <h2 class="mt-4">8. Changes to Terms</h2>
+    <p>These Terms may be updated from time to time. Continued use of the App after updates means you accept the updated version.</p>
+
+    <h2 class="mt-4">9. Contact</h2>
+    <p>For support and legal questions: <a href="mailto:atmazegames@gmail.com">atmazegames@gmail.com</a></p>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    const themeToggle = document.getElementById('themeToggle');
+    const htmlTag = document.documentElement;
+
+    themeToggle.addEventListener('click', () => {
+      const current = htmlTag.getAttribute('data-bs-theme');
+      const next = current === 'light' ? 'dark' : 'light';
+      htmlTag.setAttribute('data-bs-theme', next);
+      themeToggle.textContent = next === 'dark' ? '☀️ Light' : '🌙 Dark';
+    });
+  </script>
+</body>
+</html>
